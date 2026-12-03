@@ -84,7 +84,7 @@ details .course { margin-top: 8px; }
 </head><body>
 <div class="wrap">
   <header>
-    <div class="eyebrow">St. Veit an der Glan · Stand Montag, 30. November 2026</div>
+    <div class="eyebrow">St. Veit an der Glan · Stand Donnerstag, 3. Dezember 2026</div>
     <h1>Mittag in St. Veit</h1>
     <p class="sub">Mittagsmenüs der Restaurants, die ihr Menü auf der eigenen Homepage zeigen. Die Karten gelten für die aktuelle Woche.</p>
   </header>
@@ -139,36 +139,25 @@ details .course { margin-top: 8px; }
         <a href="https://www.hirterstube.at/tagesangebote.html">Tagesangebote auf der Homepage</a>
       </div>
     </article>
-  </section>
-
-  <section>
-    <h2 style="margin-bottom:12px">Karte für diese Woche noch nicht online</h2>
-    <div class="grid">
-      <article class="card">
-        <div class="card-head">
-          <div>
-            <h3>Gasthof-Restaurant Sonnhof</h3>
-            <p class="addr">Völkermarkter Straße 37</p>
-          </div>
-          <span class="pill warn">Letzte Karte 25.–27.11.</span>
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h2>Gasthof-Restaurant Sonnhof</h2>
+          <p class="addr">Völkermarkter Straße 37 · Wochenkarte Mi 2.–Fr 4.12.</p>
         </div>
-        <div class="meta">
-          <span>Menüpreis <span class="price">€ 11,80</span></span>
-          <span><b>Mi–Sa</b> 07:00–00:00, <b>So</b> 07:00–22:00</span>
-          <span><b>Mo, Di</b> Ruhetag</span>
-        </div>
-        <details>
-          <summary>Letzte veröffentlichte Karte ansehen</summary>
-          <div class="course"><div class="k">Mi 25.11.</div><div class="v">Kürbiscremesuppe<small>I Hendlbrust mit Paprikarahmsauce, Reis und gemischtem Salat · II Moussaka mit Melanzani und Kartoffeln, mit buntem Blattsalat</small></div></div>
-          <div class="course"><div class="k">Do 26.11.</div><div class="v">Rindsuppe mit Kaspressknödel<small>I Hausspieß mit Pommes frites, würzigem Dip und gemischtem Salat · II Topfenreingalan mit Schnittlauchsauce und grünem Salat</small></div></div>
-          <div class="course"><div class="k">Fr 27.11.</div><div class="v">Serbische Bohnensuppe<small>I Fischfilet mit Zitronenbutter, Rucolakartoffeln und gemischtem Salat · II Gefülltes Braumeisterschnitzel mit Kartoffelpüree und gemischtem Salat</small></div></div>
-        </details>
-        <div class="links">
-          <a href="https://www.sonn-hof.at/restaurant/tagesmenue">Tagesmenü auf der Homepage</a>
-          <span>Tel. +43 4212 2447</span>
-        </div>
-      </article>
-    </div>
+        <span class="pill ok">Aktuell diese Woche</span>
+      </div>
+      <div id="sonn"></div>
+      <div class="meta">
+        <span>Menüpreis <span class="price">€ 11,80</span></span>
+        <span><b>Mi–Sa</b> 07:00–00:00, <b>So</b> 07:00–22:00</span>
+        <span><b>Mo, Di</b> Ruhetag</span>
+        <span>Tel. +43 4212 2447</span>
+      </div>
+      <div class="links">
+        <a href="https://www.sonn-hof.at/restaurant/tagesmenue">Tagesmenü auf der Homepage</a>
+      </div>
+    </article>
   </section>
 
   <section>
@@ -207,13 +196,13 @@ details .course { margin-top: 8px; }
   <section class="stats" id="stats" aria-label="Überblick" hidden>
     <div class="stat"><b>7</b><span>Restaurants geprüft</span></div>
     <div class="stat"><b>3</b><span>mit Menü auf der Homepage</span></div>
-    <div class="stat"><b>2</b><span>mit Karte für diese Woche</span></div>
+    <div class="stat"><b>3</b><span>mit Karte für diese Woche</span></div>
     <div class="stat"><b>€ 11,90</b><span>Menüpreis Steirerhof mit Suppe und Salat</span></div>
   </section>
   </div>
 
   <footer>
-    Quellen: hirterstube.at (KW 49), wirtshaus-steirerhof.at (KW 49), sonn-hof.at (jeweils abgerufen am 30.11.2026), Herold, Schlemmer Atlas. Das Menü kann sich kurzfristig ändern, im Zweifel beim Lokal anrufen.
+    Quellen: hirterstube.at (KW 49), wirtshaus-steirerhof.at (KW 49), sonn-hof.at (abgerufen am 30.11., Sonnhof am 3.12.2026), Herold, Schlemmer Atlas. Das Menü kann sich kurzfristig ändern, im Zweifel beim Lokal anrufen.
   </footer>
 </div>
 
@@ -235,6 +224,14 @@ details .course { margin-top: 8px; }
     { k: ["Alt Wiener Kessel-Rindsgulasch", "serviert mit Serviettenknödel"], v: ["Gefüllte Calamari mit Schinken und Spinat", "serviert auf Bandnudeln mit einer Safran-Weißwein-Rahmsauce"] },
     { k: ["Würzige Ripperl mit Bratensaft und Grillsauce", "serviert mit Knoblauchstangerl"], v: ["Überbackene Ofenkartoffel", "serviert mit gebratenen Putenstreifen und cremigem Guacamoledip"] }
   ];
+  var sonn = [
+    null, null,
+    { s: "Kartoffelcremesuppe", k: ["Putengeschnetzeltes mit Nudeln", "und gemischtem Salat"], v: ["Rucolarisotto", "mit glasierten Cocktailtomaten und buntem Blattsalat"] },
+    { s: "Hühnersuppe mit Nudeln", k: ["Schweinskarree mit Semmelfülle", "glasierte Karottenstifterl und gemischter Salat"], v: ["Kaiserschmarrn", "mit Kompott"] },
+    { s: "Legierte Grießsuppe", k: ["Fischfilet mit Dillrahmsauce", "Polenta und gemischter Salat"], v: ["Bauernkotelette", "Kartoffeln, Zwiebel, Speck, Champignons, gemischter Salat"] },
+    null
+  ];
+  var box4 = document.getElementById("sonn");
   var box2 = document.getElementById("steirer");
   var box3 = document.getElementById("hirter");
   function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
@@ -244,6 +241,9 @@ details .course { margin-top: 8px; }
   function show(i) {
     var st = steirer[i];
     box2.innerHTML = st ? srow("Menü 1", st.k) + srow("Menü 2", st.v) : '<p class="note">Samstag geschlossen.</p>';
+    var so = sonn[i];
+    box4.innerHTML = so ? srow("Suppe", [so.s, ""]) + srow("Menü I", so.k) + srow("Menü II", so.v)
+      : '<p class="note">' + (i < 2 ? 'Montag und Dienstag Ruhetag.' : 'Für Samstag ist keine Karte veröffentlicht.') + '</p>';
     var h = hirter[i];
     box3.innerHTML = h ? srow("Menü I", h.k) + srow("Menü II", h.v) : '<p class="note">Montag Ruhetag.</p>';
     var b = document.querySelectorAll(".day[data-day]");
