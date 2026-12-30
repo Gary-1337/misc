@@ -84,7 +84,7 @@ details .course { margin-top: 8px; }
 </head><body>
 <div class="wrap">
   <header>
-    <div class="eyebrow">St. Veit an der Glan · Stand Montag, 21. Dezember 2026</div>
+    <div class="eyebrow">St. Veit an der Glan · Stand Mittwoch, 30. Dezember 2026</div>
     <h1>Mittag in St. Veit</h1>
     <p class="sub">Mittagsmenüs der Restaurants, die ihr Menü auf der eigenen Homepage zeigen. Die Karten gelten für die aktuelle Woche.</p>
   </header>
@@ -92,12 +92,12 @@ details .course { margin-top: 8px; }
   <h2 style="margin-bottom:-8px">Menü diese Woche</h2>
   <div class="days" role="group" aria-label="Tag wählen">
     <span class="lbl">Tag</span>
-    <button class="day" type="button" data-day="0" aria-pressed="true">Mo 21.12.</button>
-    <button class="day" type="button" data-day="1" aria-pressed="false">Di 22.12.</button>
-    <button class="day" type="button" data-day="2" aria-pressed="false">Mi 23.12.</button>
-    <button class="day" type="button" data-day="3" aria-pressed="false">Do 24.12.</button>
-    <button class="day" type="button" data-day="4" aria-pressed="false">Fr 25.12.</button>
-    <button class="day" type="button" data-day="5" aria-pressed="false">Sa 26.12.</button>
+    <button class="day" type="button" data-day="0" aria-pressed="true">Mo 28.12.</button>
+    <button class="day" type="button" data-day="1" aria-pressed="false">Di 29.12.</button>
+    <button class="day" type="button" data-day="2" aria-pressed="false">Mi 30.12.</button>
+    <button class="day" type="button" data-day="3" aria-pressed="false">Do 31.12.</button>
+    <button class="day" type="button" data-day="4" aria-pressed="false">Fr 1.1.</button>
+    <button class="day" type="button" data-day="5" aria-pressed="false">Sa 2.1.</button>
   </div>
 
   <section class="grid" aria-label="Menü diese Woche">
@@ -105,9 +105,9 @@ details .course { margin-top: 8px; }
       <div class="card-head">
         <div>
           <h2>Wirtshaus Steirerhof</h2>
-          <p class="addr">Klagenfurter Straße 38 · Tagesmenükarte KW 52</p>
+          <p class="addr">Klagenfurter Straße 38 · Weihnachtsferien bis 6.1.2027</p>
         </div>
-        <span class="pill ok">Aktuell diese Woche</span>
+        <span class="pill warn">Weihnachtsferien</span>
       </div>
       <div id="steirer"></div>
       <div class="meta">
@@ -124,7 +124,7 @@ details .course { margin-top: 8px; }
       <div class="card-head">
         <div>
           <h2>Hirter Stüberl</h2>
-          <p class="addr">Postgasse 10 · Wochenkarte 21.–27.12.</p>
+          <p class="addr">Postgasse 10 · Wochenkarte KW 53, 29.12.–2.1.</p>
         </div>
         <span class="pill ok">Aktuell diese Woche</span>
       </div>
@@ -139,36 +139,25 @@ details .course { margin-top: 8px; }
         <a href="https://www.hirterstube.at/tagesangebote.html">Tagesangebote auf der Homepage</a>
       </div>
     </article>
-  </section>
-
-  <section>
-    <h2 style="margin-bottom:12px">Karte für diese Woche noch nicht online</h2>
-    <div class="grid">
-      <article class="card">
-        <div class="card-head">
-          <div>
-            <h3>Gasthof-Restaurant Sonnhof</h3>
-            <p class="addr">Völkermarkter Straße 37</p>
-          </div>
-          <span class="pill warn">Neue Karte folgt, letzte Karte 16.–18.12.</span>
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <h2>Gasthof-Restaurant Sonnhof</h2>
+          <p class="addr">Völkermarkter Straße 37 · Wochenkarte Mi 30.12.</p>
         </div>
-        <div class="meta">
-          <span>Menüpreis <span class="price">€ 11,80</span></span>
-          <span><b>Mi–Sa</b> 07:00–00:00, <b>So</b> 07:00–22:00</span>
-          <span><b>Mo, Di</b> Ruhetag</span>
-        </div>
-        <details>
-          <summary>Letzte veröffentlichte Karte ansehen</summary>
-          <div class="course"><div class="k">Mi 16.12.</div><div class="v">Süßkartoffelcremesuppe<small>I Schweinsgulasch mit Semmelknödel und gemischtem Salat · II Spinat-Ricotta-Tortellini mit Parmesan und Olivenöl, buntem Blattsalat</small></div></div>
-          <div class="course"><div class="k">Do 17.12.</div><div class="v">Rindsuppe mit Leberschnitten<small>I Hühnerbrüstchen Caprese mit Reis und gemischtem Salat · II Grießschmarrn mit Kompott</small></div></div>
-          <div class="course"><div class="k">Fr 18.12.</div><div class="v">Selleriecremesuppe<small>I Lachsnudeln mit grünem Salat · II Gekochter Rollschinken mit Kartoffelpüree und Erbsen</small></div></div>
-        </details>
-        <div class="links">
-          <a href="https://www.sonn-hof.at/restaurant/tagesmenue">Tagesmenü auf der Homepage</a>
-          <span>Tel. +43 4212 2447</span>
-        </div>
-      </article>
-    </div>
+        <span class="pill ok">Aktuell diese Woche</span>
+      </div>
+      <div id="sonn"></div>
+      <div class="meta">
+        <span>Menüpreis <span class="price">€ 11,80</span></span>
+        <span><b>Mi–Sa</b> 07:00–00:00, <b>So</b> 07:00–22:00</span>
+        <span><b>Mo, Di</b> Ruhetag</span>
+        <span>Tel. +43 4212 2447</span>
+      </div>
+      <div class="links">
+        <a href="https://www.sonn-hof.at/restaurant/tagesmenue">Tagesmenü auf der Homepage</a>
+      </div>
+    </article>
   </section>
 
   <section>
@@ -213,39 +202,41 @@ details .course { margin-top: 8px; }
   </div>
 
   <footer>
-    Quellen: wirtshaus-steirerhof.at (KW 52), hirterstube.at und sonn-hof.at (jeweils abgerufen am 21.12.2026), Herold, Schlemmer Atlas. Das Menü kann sich kurzfristig ändern, im Zweifel beim Lokal anrufen.
+    Quellen: wirtshaus-steirerhof.at, hirterstube.at (KW 53) und sonn-hof.at (jeweils abgerufen am 30.12.2026), Herold, Schlemmer Atlas. Das Menü kann sich kurzfristig ändern, im Zweifel beim Lokal anrufen.
   </footer>
 </div>
 
 <script>
 (function () {
-  var steirer = [
-    { k: ["Wiener Schnitzel vom Schwein", "mit Erbsenreis"], v: ["Gnocchi mit Käsesauce", "und Parmesan"] },
-    { k: ["Reisfleisch", "mit Parmesan"], v: ["Gebackene Champignons", "mit Sauce Tartare und Kartoffeln"] },
-    { k: ["Grillteller", "mit Pommes und Dip"], v: ["Kärntner Kürbisnudeln", "mit Butter und Schnittlauch"] },
-    "Heiligabend: von 10 bis 15 Uhr geöffnet, mit eigener Karte.",
-    "Christtag: von 10 bis 15 Uhr geöffnet, mit eigener Karte.",
-    "Samstag geschlossen."
-  ];
+  var steirer = "Weihnachtsferien bis einschließlich Mittwoch, 6.1.2027.";
   var hirter = [
     "Montag Ruhetag.",
-    { k: ["Gekochtes Rindfleisch „Alt Wien“", "serviert mit Röstikartoffeln und Semmelkren"], v: ["Zweierlei Gebackenes vom Rotbarschfilet und Calamariringe", "dazu Sauce Tartare und frischem Kartoffelsalat"] },
-    { k: ["Zartes Stück von der Karreerose mit Käse überbacken an Pfefferrahmsauce", "dazu Butterreis und Broccoliröschen mit Mandelbutter"], v: ["Geröstete Kürbisknödel", "mit frischem Gemüse und Ei, serviert mit grünem Salatteller"] },
-    "Weihnachtsfeiertage geschlossen, ab Di 29.12. wieder geöffnet.",
-    "Weihnachtsfeiertage geschlossen, ab Di 29.12. wieder geöffnet.",
-    "Weihnachtsfeiertage geschlossen, ab Di 29.12. wieder geöffnet."
+    { k: ["Knusper-Tortilla-Wrap mit Hühnerfleisch", "dazu Dipsauce und Gemüsevariation"], v: ["Gebratenes Fischfilet auf Fenchelragout", "serviert mit Kräuterreis"] },
+    { k: ["Gnocchi in Schinkenrahmsauce und geriebenem Grana", "serviert mit grünem Salatteller"], v: ["Gebackene Champignons mit Sauce Tartare", "dazu Kartoffeln und grüner Salatteller"] },
+    { k: ["Knuspriger Schweinebauch an Natursafterl", "dazu Serviettenknödel und Sauerkraut"], v: ["Hausgemachter Heringsalat fein", "garniert mit Kaviar, gekochtem Ei und einer Semmel"] },
+    "Neujahr: Lokal geschlossen.",
+    { k: ["Geschmortes Hirschragout in Wurzelsauce", "dazu Butterspätzle und Blaukraut"], v: ["Schweinefilet an Gorgonzolarahmsauce", "dazu Kroketten und Gemüsebouquet"] }
   ];
-  var box3 = document.getElementById("hirter");
+  var sonn = [
+    "Montag und Dienstag Ruhetag.", "Montag und Dienstag Ruhetag.",
+    { s: "Champignoncremesuppe", k: ["Gerollter Putenbraten, gefüllt", "mit Reis und gemischtem Salat"], v: ["Gebackene Kürbis-Kartoffellaibchen", "mit Joghurtdip und buntem Blattsalat"] },
+    "Silvester: geschlossen.",
+    "Neujahr: geschlossen.",
+    "Für Samstag ist keine Karte veröffentlicht."
+  ];
   var box2 = document.getElementById("steirer");
+  var box3 = document.getElementById("hirter");
+  var box4 = document.getElementById("sonn");
   function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
   function srow(label, a) {
     return '<div class="course"><div class="k">' + label + '</div><div class="v">' + esc(a[0]) + '<small>' + esc(a[1]) + '</small></div></div>';
   }
   function show(i) {
-    var st = steirer[i];
-    box2.innerHTML = typeof st === "string" ? '<p class="note">' + st + '</p>' : srow("Menü 1", st.k) + srow("Menü 2", st.v);
+    box2.innerHTML = '<p class="note">' + steirer + '</p>';
     var h = hirter[i];
     box3.innerHTML = typeof h === "string" ? '<p class="note">' + h + '</p>' : srow("Menü I", h.k) + srow("Menü II", h.v);
+    var so = sonn[i];
+    box4.innerHTML = typeof so === "string" ? '<p class="note">' + so + '</p>' : srow("Suppe", [so.s, ""]) + srow("Menü I", so.k) + srow("Menü II", so.v);
     var b = document.querySelectorAll(".day[data-day]");
     for (var j = 0; j < b.length; j++) b[j].setAttribute("aria-pressed", String(j === i));
   }
@@ -254,8 +245,9 @@ details .course { margin-top: 8px; }
   });
   var start = 0;
   try {
-    var t = new Date();
-    if (t.getFullYear() === 2026 && t.getMonth() === 11 && t.getDate() >= 21 && t.getDate() <= 26) start = t.getDate() - 21;
+    var t = new Date(), y = t.getFullYear(), m = t.getMonth(), d = t.getDate();
+    if (y === 2026 && m === 11 && d >= 28 && d <= 31) start = d - 28;
+    else if (y === 2027 && m === 0 && d >= 1 && d <= 2) start = d + 3;
   } catch (e) {}
   show(start);
   var sb = document.getElementById("statsBtn"), sp = document.getElementById("stats");
